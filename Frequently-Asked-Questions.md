@@ -22,7 +22,7 @@ If anyone tries to mention this client as a sole excuse to prove their legitimac
 
 <h1 align="center">What versions are supported?</h1>
 
-Currently, the only version supported is 1.8.9 is currently in the works and will be released.
+Currently, the only version supported is 1.8.9 is currently in the works.
 
 <h1 align="center">How can I guarantee this version does not contain any malicious software (eg. Loggers, Trojans, Spyware)?</h1>
 
