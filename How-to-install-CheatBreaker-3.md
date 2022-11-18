@@ -1,5 +1,3 @@
-<h1 align="center">How to install CheatBreaker</h1>
-
 <h1 align="center">Windows Installation</h1>
 
 1. Press **Windows Key** + **R** and paste **%appdata%/.minecraft/versions**
