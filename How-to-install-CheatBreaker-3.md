@@ -19,7 +19,7 @@ If you are setting up CheatBreaker for the first time (Minecraft Launcher)
 
 2. Open the Minecraft Launcher
 3. Go to the **Installations** tab and click **New Installation**.
-4. Open the **Version** drop down menu and find **release**
+4. Open the **Version** drop down menu and find **CB-3.0**
 5. Click **Create** and click **Play!**
 
 <h1 align="center">Linux Installation</h1>
