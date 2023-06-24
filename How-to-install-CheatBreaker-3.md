@@ -8,7 +8,7 @@ If you are setting up CheatBreaker for the first time (Minecraft Launcher)
 
 3. Open the Minecraft Launcher
 4. Go to the _Installations_ tab and click **New Installation**.
-5. Open the Version drop down menu and find **CB-3.0**
+5. Open the Version drop down menu and find **Mexay Client**
 6. Click **Create** and click **Play!**
 
 <h1 align="center">macOS Installation</h1>
@@ -19,7 +19,7 @@ If you are setting up CheatBreaker for the first time (Minecraft Launcher)
 
 2. Open the Minecraft Launcher
 3. Go to the **Installations** tab and click **New Installation**.
-4. Open the **Version** drop down menu and find **CB-3.0**
+4. Open the **Version** drop down menu and find **Mexay Client**
 5. Click **Create** and click **Play!**
 
 <h1 align="center">Linux Installation</h1>
@@ -30,5 +30,5 @@ If you are setting up CheatBreaker for the first time (Minecraft Launcher)
 
 2. Open the Minecraft Launcher
 3. Go to the **Installations** tab and click **New Installation**.
-4. Open the **Version** drop down menu and find **CB-3.0**
+4. Open the **Version** drop down menu and find **Mexay Client**
 5. Click **Create** and click **Play!**
